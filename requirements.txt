@@ -1,0 +1,9 @@
+pandas>=2.3.3
+openrouteservice>=2.3.3
+openpyxl>=3.1.5
+geopy>=2.4.1
+xlrd>=1.2.0
+ortools>=9.14.0
+numpy>=2.3.0
+folium>=0.20.0
+
